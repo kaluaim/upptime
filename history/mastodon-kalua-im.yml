@@ -1,7 +1,7 @@
 url: mastodon.kalua.im
-status: up
-code: 200
-responseTime: 1066
-lastUpdated: 2026-12-01T23:05:31.347Z
+status: down
+code: 530
+responseTime: 151
+lastUpdated: 2026-12-02T10:15:42.337Z
 startTime: 2022-12-26T03:31:04.000Z
 generator: Upptime <https://github.com/upptime/upptime>
