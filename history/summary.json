@@ -24,17 +24,17 @@
     "url": "mastodon.kalua.im",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mastodon-kalua-im",
-    "status": "up",
-    "uptime": "98.53%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "98.57%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "96.71%",
     "uptimeYear": "99.43%",
-    "time": 1512,
-    "timeDay": 665,
-    "timeWeek": 841,
-    "timeMonth": 818,
-    "timeYear": 1507,
+    "time": 1510,
+    "timeDay": 615,
+    "timeWeek": 814,
+    "timeMonth": 811,
+    "timeYear": 1505,
     "dailyMinutesDown": {
       "2025-12-22": 19,
       "2025-12-27": 18,
@@ -78,7 +78,8 @@
       "2026-09-28": 15,
       "2026-11-15": 16,
       "2026-12-03": 617,
-      "2026-12-02": 824
+      "2026-12-02": 824,
+      "2026-12-20": 0
     }
   }
 ]
